@@ -1,0 +1,301 @@
+CustomerID,Tenure,MonthlyBilling,Contract
+C1000,69,65.33,One year
+C1001,46,47.64,Month-to-month
+C1002,50,56.83,One year
+C1003,65,50.99,Month-to-month
+C1004,42,65.2,Month-to-month
+C1005,56,55.62,One year
+C1006,61,57.5,Month-to-month
+C1007,17,30.54,Month-to-month
+C1008,4,44.83,Two year
+C1009,22,106.35,Month-to-month
+C1010,21,48.22,Two year
+C1011,63,38.65,One year
+C1012,66,73.43,Month-to-month
+C1013,1,100.18,One year
+C1014,36,28.65,Month-to-month
+C1015,60,59.79,Month-to-month
+C1016,10,49.2,Two year
+C1017,58,20.97,One year
+C1018,9,83.37,One year
+C1019,34,64.41,One year
+C1020,59,66.79,One year
+C1021,22,46.19,One year
+C1022,25,76.37,Month-to-month
+C1023,21,51.52,Month-to-month
+C1024,52,61.43,Month-to-month
+C1025,19,37.29,Month-to-month
+C1026,72,34.6,Month-to-month
+C1027,33,98.39,Two year
+C1028,35,52.32,Month-to-month
+C1029,37,72.29,Month-to-month
+C1030,42,64.16,Month-to-month
+C1031,40,53.97,One year
+C1032,37,52.3,Two year
+C1033,72,80.75,Two year
+C1034,59,57.45,Month-to-month
+C1035,58,61.21,Month-to-month
+C1036,51,65.56,Two year
+C1037,45,94.41,Month-to-month
+C1038,25,82.01,One year
+C1039,72,74.57,Month-to-month
+C1040,34,50.91,Two year
+C1041,16,30.45,Month-to-month
+C1042,61,88.74,Month-to-month
+C1043,12,89.16,Month-to-month
+C1044,62,61.48,Month-to-month
+C1045,45,78.55,Two year
+C1046,9,84.54,Two year
+C1047,4,85.78,Month-to-month
+C1048,33,88.03,One year
+C1049,3,53.61,Month-to-month
+C1050,11,102.87,Month-to-month
+C1051,38,33.84,Month-to-month
+C1052,70,86.54,Month-to-month
+C1053,34,77.35,Month-to-month
+C1054,59,86.84,One year
+C1055,67,111.98,One year
+C1056,60,102.11,Month-to-month
+C1057,46,36.37,One year
+C1058,32,22.78,Two year
+C1059,38,85.42,Month-to-month
+C1060,20,39.62,Month-to-month
+C1061,36,64.69,One year
+C1062,28,85.99,Month-to-month
+C1063,18,23.91,One year
+C1064,72,18.0,Month-to-month
+C1065,1,71.48,One year
+C1066,7,66.11,Month-to-month
+C1067,14,58.85,Month-to-month
+C1068,70,65.96,Month-to-month
+C1069,50,43.49,One year
+C1070,64,27.16,Month-to-month
+C1071,15,60.83,Two year
+C1072,52,40.71,Month-to-month
+C1073,27,23.91,Month-to-month
+C1074,36,77.64,Month-to-month
+C1075,1,63.47,Month-to-month
+C1076,45,75.16,Month-to-month
+C1077,60,40.27,One year
+C1078,48,48.55,One year
+C1079,12,40.02,Month-to-month
+C1080,39,42.83,Month-to-month
+C1081,20,69.89,Month-to-month
+C1082,70,45.43,One year
+C1083,64,73.9,Month-to-month
+C1084,14,73.49,Two year
+C1085,37,115.63,One year
+C1086,68,30.18,One year
+C1087,61,87.2,One year
+C1088,51,62.76,One year
+C1089,47,64.65,Month-to-month
+C1090,4,28.75,Month-to-month
+C1091,54,53.5,Month-to-month
+C1092,35,83.58,Month-to-month
+C1093,7,62.94,Month-to-month
+C1094,18,67.03,Month-to-month
+C1095,39,57.73,One year
+C1096,53,93.86,Month-to-month
+C1097,37,64.46,Month-to-month
+C1098,45,18.0,Month-to-month
+C1099,63,47.7,Month-to-month
+C1100,50,18.0,Two year
+C1101,27,18.0,Month-to-month
+C1102,47,51.75,Month-to-month
+C1103,44,98.34,Month-to-month
+C1104,8,66.18,Month-to-month
+C1105,5,35.69,Month-to-month
+C1106,48,41.48,Month-to-month
+C1107,28,93.27,Month-to-month
+C1108,44,68.94,Month-to-month
+C1109,24,66.2,One year
+C1110,17,63.66,Month-to-month
+C1111,11,65.96,One year
+C1112,28,85.14,Month-to-month
+C1113,59,78.81,Month-to-month
+C1114,29,70.39,Two year
+C1115,28,38.93,Month-to-month
+C1116,42,77.78,Two year
+C1117,71,47.89,Two year
+C1118,29,92.35,One year
+C1119,43,33.22,Month-to-month
+C1120,32,61.56,One year
+C1121,44,64.82,One year
+C1122,33,31.88,One year
+C1123,46,108.05,Month-to-month
+C1124,40,101.51,Two year
+C1125,49,53.41,Two year
+C1126,69,84.29,Month-to-month
+C1127,11,74.47,Month-to-month
+C1128,41,18.0,Month-to-month
+C1129,32,71.26,Two year
+C1130,26,63.47,Two year
+C1131,18,67.08,Two year
+C1132,4,38.08,One year
+C1133,29,58.27,One year
+C1134,60,60.54,One year
+C1135,7,94.7,One year
+C1136,30,73.36,Two year
+C1137,70,64.86,One year
+C1138,69,103.22,Month-to-month
+C1139,16,51.12,Month-to-month
+C1140,1,55.26,Month-to-month
+C1141,49,19.58,One year
+C1142,2,104.23,One year
+C1143,22,89.11,Month-to-month
+C1144,36,87.92,Two year
+C1145,63,81.72,One year
+C1146,7,67.75,Month-to-month
+C1147,48,70.39,Month-to-month
+C1148,39,58.7,Month-to-month
+C1149,10,59.91,Month-to-month
+C1150,61,66.36,Month-to-month
+C1151,61,102.8,Month-to-month
+C1152,35,78.89,Two year
+C1153,69,63.54,Month-to-month
+C1154,44,50.52,Two year
+C1155,66,49.13,One year
+C1156,70,105.07,Two year
+C1157,42,77.67,Month-to-month
+C1158,21,66.69,Month-to-month
+C1159,11,56.35,One year
+C1160,41,37.27,Month-to-month
+C1161,14,63.33,Month-to-month
+C1162,55,86.84,One year
+C1163,67,55.19,One year
+C1164,18,59.32,Month-to-month
+C1165,40,59.47,Month-to-month
+C1166,4,67.74,Two year
+C1167,13,25.17,Month-to-month
+C1168,28,59.12,One year
+C1169,64,43.64,Month-to-month
+C1170,70,87.11,Two year
+C1171,47,45.74,Month-to-month
+C1172,43,79.43,Month-to-month
+C1173,42,103.11,Month-to-month
+C1174,5,57.16,One year
+C1175,28,49.96,Two year
+C1176,71,69.79,Month-to-month
+C1177,30,64.95,Month-to-month
+C1178,16,40.16,One year
+C1179,18,76.52,One year
+C1180,52,115.39,Month-to-month
+C1181,3,58.55,One year
+C1182,70,59.93,Month-to-month
+C1183,64,38.88,Two year
+C1184,41,72.98,Month-to-month
+C1185,34,33.83,One year
+C1186,55,37.33,One year
+C1187,40,96.99,One year
+C1188,35,42.36,Month-to-month
+C1189,24,92.03,One year
+C1190,33,103.11,One year
+C1191,55,71.48,Month-to-month
+C1192,4,78.83,Month-to-month
+C1193,2,113.81,Two year
+C1194,52,60.08,One year
+C1195,27,50.17,Month-to-month
+C1196,58,31.17,One year
+C1197,3,66.04,Month-to-month
+C1198,66,101.98,Month-to-month
+C1199,9,88.99,Two year
+C1200,30,41.45,Month-to-month
+C1201,70,43.62,Month-to-month
+C1202,8,52.4,Month-to-month
+C1203,48,72.31,Month-to-month
+C1204,53,59.87,Month-to-month
+C1205,31,70.36,Month-to-month
+C1206,6,72.42,Month-to-month
+C1207,38,57.53,Month-to-month
+C1208,32,64.0,Month-to-month
+C1209,63,70.16,Month-to-month
+C1210,50,62.9,One year
+C1211,25,77.59,Two year
+C1212,5,111.77,Month-to-month
+C1213,43,79.8,One year
+C1214,21,66.4,Month-to-month
+C1215,50,22.85,Month-to-month
+C1216,63,74.7,Month-to-month
+C1217,26,18.0,Two year
+C1218,66,29.77,Month-to-month
+C1219,38,86.37,Two year
+C1220,39,82.66,Month-to-month
+C1221,56,61.25,One year
+C1222,57,22.25,Two year
+C1223,66,55.72,Two year
+C1224,72,48.03,Month-to-month
+C1225,11,80.92,Month-to-month
+C1226,30,121.44,Month-to-month
+C1227,68,70.42,One year
+C1228,23,45.52,Month-to-month
+C1229,1,35.74,Month-to-month
+C1230,42,63.6,Two year
+C1231,55,60.58,Month-to-month
+C1232,54,36.21,Month-to-month
+C1233,59,67.91,Two year
+C1234,47,36.23,Month-to-month
+C1235,10,92.8,Month-to-month
+C1236,61,91.57,Month-to-month
+C1237,31,92.12,Month-to-month
+C1238,62,53.15,Month-to-month
+C1239,59,77.86,One year
+C1240,70,61.7,Two year
+C1241,2,55.28,One year
+C1242,63,56.52,One year
+C1243,46,32.51,Month-to-month
+C1244,35,28.9,One year
+C1245,58,84.86,One year
+C1246,69,60.22,One year
+C1247,37,70.41,Two year
+C1248,7,90.04,One year
+C1249,53,21.67,Month-to-month
+C1250,17,45.4,One year
+C1251,17,69.38,Month-to-month
+C1252,14,74.8,Month-to-month
+C1253,15,55.57,One year
+C1254,66,90.73,Two year
+C1255,27,70.26,Month-to-month
+C1256,8,34.67,Month-to-month
+C1257,13,41.73,One year
+C1258,29,85.14,Month-to-month
+C1259,25,76.6,Month-to-month
+C1260,23,18.0,Month-to-month
+C1261,69,98.69,Month-to-month
+C1262,63,79.95,One year
+C1263,42,98.58,One year
+C1264,72,55.41,Month-to-month
+C1265,25,57.61,Two year
+C1266,10,36.84,Two year
+C1267,20,128.42,Month-to-month
+C1268,7,60.61,Month-to-month
+C1269,69,104.69,Month-to-month
+C1270,16,48.82,Two year
+C1271,33,69.1,Two year
+C1272,15,23.22,Month-to-month
+C1273,71,55.43,Month-to-month
+C1274,12,89.59,Month-to-month
+C1275,38,33.71,Month-to-month
+C1276,69,91.81,Two year
+C1277,38,73.43,Month-to-month
+C1278,65,38.9,Month-to-month
+C1279,65,52.46,Month-to-month
+C1280,56,53.52,Month-to-month
+C1281,54,63.76,One year
+C1282,42,51.6,Month-to-month
+C1283,42,44.32,Month-to-month
+C1284,60,57.39,Month-to-month
+C1285,31,39.33,Two year
+C1286,69,32.76,One year
+C1287,64,63.8,Month-to-month
+C1288,27,87.07,Two year
+C1289,30,26.77,Month-to-month
+C1290,52,65.09,One year
+C1291,67,48.75,Month-to-month
+C1292,7,40.57,Two year
+C1293,5,86.34,Month-to-month
+C1294,18,52.05,Month-to-month
+C1295,31,102.46,One year
+C1296,12,45.5,Month-to-month
+C1297,38,74.66,Month-to-month
+C1298,39,59.32,Month-to-month
+C1299,69,46.15,Month-to-month
